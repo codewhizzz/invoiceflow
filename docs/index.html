@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InvoiceFlow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="tag">Open source · Node.js</p>
+    <h1>Invoice<span>Flow</span></h1>
+    <p class="lead">Accurate invoice totals with discounts and tax, tested on every commit.</p>
+    <a class="btn" href="https://github.com/">View on GitHub</a>
+  </header>
+
+  <main>
+    <section class="cards">
+      <article class="card">
+        <h2>Correct totals</h2>
+        <p>Discount first, then tax, rounded to two decimals.</p>
+      </article>
+      <article class="card">
+        <h2>Tested everywhere</h2>
+        <p>Linux and Windows, Node 22 and 24, on every pull request.</p>
+      </article>
+      <article class="card">
+        <h2>Secure by default</h2>
+        <p>CodeQL, Dependabot and protected branches.</p>
+      </article>
+    </section>
+
+    <section class="example">
+      <h2>Example</h2>
+      <pre><code>calculateTotal({
+  quantity: 2,
+  unitPrice: 100,
+  discountPercent: 10,
+  taxPercent: 5
+}) // 189</code></pre>
+    </section>
+  </main>
+
+  <footer>InvoiceFlow &copy; 2026 · MIT License</footer>
+</body>
+</html>
